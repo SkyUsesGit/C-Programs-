@@ -4,17 +4,23 @@ My C programs from my first semester of B.Tech, sorted by the units of the *Prog
 
 Each program has its own folder, and every file starts with a comment that explains the problem, the approach and a sample run. A new program is added every day.
 
-**Progress:** `░░░░░░░░░░░░░░░░░░░░` 0 / 86 programs uploaded
+**Progress:** `█░░░░░░░░░░░░░░░░░░░` 1 / 86 programs uploaded (last updated 21 December 2026)
 
 ## Units
 
 | # | Unit | Topics | Programs | Status |
 |---|------|--------|----------|--------|
-| 1 | Programming Concepts | Operators, input/output, if-else, switch, loops, star and number patterns, macros | 0 / 39 | Coming soon |
+| 1 | [Programming Concepts](Unit-1-Programming-Concepts/) | Operators, input/output, if-else, switch, loops, star and number patterns, macros | 1 / 39 | In progress |
 | 2 | Arrays and Strings | 1D and 2D arrays, matrix operations, searching, sorting, string functions | 0 / 25 | Coming soon |
 | 3 | Functions | Types of functions, call by value, call by reference, recursion | 0 / 12 | Coming soon |
 | 4 | Structures and Unions | Defining structures and unions, storing records, sizeof and memory layout | 0 / 4 | Coming soon |
 | 5 | Pointers | Declaring pointers, dereferencing, addresses, pointers with functions | 0 / 6 | Coming soon |
+
+## Programs
+
+### Unit 1: Programming Concepts
+
+- [Check whether a character is an alphabet, a digit or a special character](Unit-1-Programming-Concepts/alphabet-digit-or-special-character/)
 
 ## Repository layout
 
