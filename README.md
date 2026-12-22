@@ -1,40 +1,28 @@
 # Programming in C
 
-My C programs from my first semester of B.Tech, sorted by the units of the *Programming in C* (TEE7300) syllabus.
+Programs I wrote while learning to code, sorted by topic.
 
-Each program has its own folder, and every file starts with a comment that explains the problem, the approach and a sample run. A new program is added every day.
-
-**Progress:** `█░░░░░░░░░░░░░░░░░░░` 1 / 86 programs uploaded (last updated 21 December 2026)
+**Progress:** `█░░░░░░░░░░░░░░░░░░░` 2 / 129 programs uploaded (last updated 22 December 2026)
 
 ## Units
 
 | # | Unit | Topics | Programs | Status |
 |---|------|--------|----------|--------|
-| 1 | [Programming Concepts](Unit-1-Programming-Concepts/) | Operators, input/output, if-else, switch, loops, star and number patterns, macros | 1 / 39 | In progress |
-| 2 | Arrays and Strings | 1D and 2D arrays, matrix operations, searching, sorting, string functions | 0 / 25 | Coming soon |
-| 3 | Functions | Types of functions, call by value, call by reference, recursion | 0 / 12 | Coming soon |
-| 4 | Structures and Unions | Defining structures and unions, storing records, sizeof and memory layout | 0 / 4 | Coming soon |
-| 5 | Pointers | Declaring pointers, dereferencing, addresses, pointers with functions | 0 / 6 | Coming soon |
+| 1 | [Programming Concepts](Unit-1-Programming-Concepts/) | History of C, Middle level language, Compiler, Interpreter, Character set, Pseudo... | 1 / 50 | In progress |
+| 2 | [Arrays and Strings](Unit-2-Arrays-and-Strings/) | Introduction, one dimensional array and two-dimensional arrays: declaration,... | 1 / 47 | In progress |
+| 3 | Functions in C | Introduction, function definition and declaration, arguments and parameters, local... | 0 / 21 | Coming soon |
+| 4 | Structures and Unions | Introduction, structure definition, declaration and initialization, operations on... | 0 / 5 | Coming soon |
+| 5 | Pointers | Pointers, Introduction, declaration and initialization of pointer variables, dynamic... | 0 / 6 | Coming soon |
 
 ## Programs
 
-### Unit 1: Programming Concepts
+### Programming Concepts
 
-- [Check whether a character is an alphabet, a digit or a special character](Unit-1-Programming-Concepts/alphabet-digit-or-special-character/)
+- [Alphabet digit or special character](Unit-1-Programming-Concepts/alphabet-digit-or-special-character/)
 
-## Repository layout
+### Arrays and Strings
 
-```
-Programming-in-C/
-├── Unit-1-Programming-Concepts/
-├── Unit-2-Arrays-and-Strings/
-├── Unit-3-Functions/
-├── Unit-4-Structures-and-Unions/
-├── Unit-5-Pointers/
-│   └── <program-name>/
-│       └── <program>.c   # Commented code with a sample run
-└── README.md             # This file (updated with every upload)
-```
+- [Arrays](Unit-2-Arrays-and-Strings/arrays/)
 
 ## How to run a program
 
@@ -43,19 +31,19 @@ gcc program.c -o program -lm
 ./program
 ```
 
-On Windows, run `program.exe` instead of `./program`.
+## Layout
 
-## Tools used
-- C (C99 and later)
-- GCC (MinGW-w64 on Windows)
-- Git and GitHub
-
-## What I learned
-- Writing clean control flow with branches, loops and switch
-- Working with 1D/2D arrays, matrices and strings
-- Breaking code into functions, passing by value and by reference, and recursion
-- Grouping data with structures and unions, and how they use memory
-- Using pointers to read and change data through addresses
+```
+Unit-1-Programming-Concepts/
+Unit-2-Arrays-and-Strings/
+Unit-3-Functions-in-C/
+Unit-4-Structures-and-Unions/
+Unit-5-Pointers/
+└── <program>/        # one folder per program
+```
 
 ## Author
-Akash Kumar Maurya
+Your Name
+
+---
+*Organized and published with [codedrip](https://github.com/SkyUsesGit/codedrip).*
