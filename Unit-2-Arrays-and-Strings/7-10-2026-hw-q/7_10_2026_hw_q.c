@@ -1,4 +1,4 @@
-// 7-10-2026, hw Q
+//Array Reverse
 #include<stdio.h>
 int main(){
     int n;
