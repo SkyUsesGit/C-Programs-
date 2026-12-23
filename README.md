@@ -44,7 +44,7 @@ Unit-5-Pointers/
 ```
 
 ## Author
-Your Name
+Akash Kumar Maurya 
 
 ---
 *Organized and published with [codedrip](https://github.com/SkyUsesGit/codedrip).*
