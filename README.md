@@ -2,14 +2,14 @@
 
 Programs I wrote while learning to code, sorted by topic.
 
-**Progress:** `█░░░░░░░░░░░░░░░░░░░` 4 / 129 programs uploaded (last updated 24 December 2026)
+**Progress:** `█░░░░░░░░░░░░░░░░░░░` 5 / 129 programs uploaded (last updated 25 December 2026)
 
 ## Units
 
 | # | Unit | Topics | Programs | Status |
 |---|------|--------|----------|--------|
 | 1 | [Programming Concepts](Unit-1-Programming-Concepts/) | History of C, Middle level language, Compiler, Interpreter, Character set, Pseudo... | 1 / 50 | In progress |
-| 2 | [Arrays and Strings](Unit-2-Arrays-and-Strings/) | Introduction, one dimensional array and two-dimensional arrays: declaration,... | 3 / 47 | In progress |
+| 2 | [Arrays and Strings](Unit-2-Arrays-and-Strings/) | Introduction, one dimensional array and two-dimensional arrays: declaration,... | 4 / 47 | In progress |
 | 3 | Functions in C | Introduction, function definition and declaration, arguments and parameters, local... | 0 / 21 | Coming soon |
 | 4 | Structures and Unions | Introduction, structure definition, declaration and initialization, operations on... | 0 / 5 | Coming soon |
 | 5 | Pointers | Pointers, Introduction, declaration and initialization of pointer variables, dynamic... | 0 / 6 | Coming soon |
@@ -25,6 +25,7 @@ Programs I wrote while learning to code, sorted by topic.
 - [Arrays](Unit-2-Arrays-and-Strings/arrays/)
 - [7-10-2026, hw Q](Unit-2-Arrays-and-Strings/7-10-2026-hw-q/)
 - [Given matrix](Unit-2-Arrays-and-Strings/given-matrix/)
+- [Sum of rows and elements of entire matrix](Unit-2-Arrays-and-Strings/sum-of-rows-and-elements-of-entire/)
 
 ## How to run a program
 
